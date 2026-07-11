@@ -11,7 +11,7 @@
 #include <U8g2lib.h>
 #include "nijika.h"
 
-#define FIRMWARE_VERSION "v0.0.6"
+#define FIRMWARE_VERSION "v0.0.1"
 #define GH_REPO "Debagnik/project-tenki"
 
 const char* CONFIG_FILE = "/config.json";
